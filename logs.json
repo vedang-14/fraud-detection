@@ -1,0 +1,121 @@
+[ {
+  "transactionData" : "{amount=4000, location=international, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "0",
+  "currentHash" : "fake123"
+}, {
+  "transactionData" : "{amount=40000, location=international, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "4edcd9d44bd64e56152fea32a2c3fbfa7f4859a76c8c1fece33e789e4090d280",
+  "currentHash" : "da7cc86be84e6581b3f4a3a7297c90bc3376cb0612e0c74499a62b7150804469"
+}, {
+  "transactionData" : "{amount=6000, location=Mumbai, userId=xyz}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "da7cc86be84e6581b3f4a3a7297c90bc3376cb0612e0c74499a62b7150804469",
+  "currentHash" : "b8562c6ba69ab646b80632b6bd7c8cb026241adeda67f1b14be6a88dbeadfe39"
+}, {
+  "transactionData" : "{amount=100000, location=unknown, userId=suspicious}",
+  "riskScore" : 80,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "b8562c6ba69ab646b80632b6bd7c8cb026241adeda67f1b14be6a88dbeadfe39",
+  "currentHash" : "17c874352cb0850b320c3279c7ea56f3776f56adc5e22d18005bdc6a8ed6bde1"
+}, {
+  "transactionData" : "{amount=100000, location=unknown, userId=suspicious}",
+  "riskScore" : 80,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "17c874352cb0850b320c3279c7ea56f3776f56adc5e22d18005bdc6a8ed6bde1",
+  "currentHash" : "80a3dfb748f83cde1d703ef79ac3f2e5d82f73dec73be26c9c6f2a489e09afb6"
+}, {
+  "transactionData" : "{amount=4000, location=international, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "80a3dfb748f83cde1d703ef79ac3f2e5d82f73dec73be26c9c6f2a489e09afb6",
+  "currentHash" : "cf0f04c4dc448780e3f5f52cb101ff9597dbbb90c113c20cd86d7777b152ad63"
+}, {
+  "transactionData" : "{amount=4000, location=international, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "cf0f04c4dc448780e3f5f52cb101ff9597dbbb90c113c20cd86d7777b152ad63",
+  "currentHash" : "4adf074fa6b31cc57b2db22ca9aac24f6114657d4a4c5b2830a097605161b00e"
+}, {
+  "transactionData" : "{amount=4000, location=international, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "4adf074fa6b31cc57b2db22ca9aac24f6114657d4a4c5b2830a097605161b00e",
+  "currentHash" : "03c0d260c3ef3bd26a6e2f3f21fa50bb3c07a560a16af59439bfa951a341f99b"
+}, {
+  "transactionData" : "{amount=10000, location=suspicious, userId=unknown}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "03c0d260c3ef3bd26a6e2f3f21fa50bb3c07a560a16af59439bfa951a341f99b",
+  "currentHash" : "8a9fb7660b26c2c8ac1b565e9e311c688caf5129f5329d6e8e56c3d61c14c16f"
+}, {
+  "transactionData" : "{amount=10000000, location=suspicious, userId=unknown}",
+  "riskScore" : 80,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "8a9fb7660b26c2c8ac1b565e9e311c688caf5129f5329d6e8e56c3d61c14c16f",
+  "currentHash" : "4da7965770d1a66c0575561f6290a5916b09db850ddf664714bfd059dd8c8c3c"
+}, {
+  "transactionData" : "{amount=5000, location=Russia, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 50,
+  "decision" : "SUSPICIOUS ⚠️",
+  "previousHash" : "4da7965770d1a66c0575561f6290a5916b09db850ddf664714bfd059dd8c8c3c",
+  "currentHash" : "e88c0617b9e1047dbeaae1f8c5a1194868c245150f4fa1ed7dc30005c90f334e"
+}, {
+  "transactionData" : "{amount=5000, location=international, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 50,
+  "decision" : "SUSPICIOUS ⚠️",
+  "previousHash" : "e88c0617b9e1047dbeaae1f8c5a1194868c245150f4fa1ed7dc30005c90f334e",
+  "currentHash" : "1b36b2963694fa0db90b831ff82488dd2d3fd30cc01bd8be049d4571af4254d6"
+}, {
+  "transactionData" : "{amount=75000, location=Russia, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 100,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "1b36b2963694fa0db90b831ff82488dd2d3fd30cc01bd8be049d4571af4254d6",
+  "currentHash" : "303e13e90e3d09fba5c692633112aa53c951c99349d16b34f2aa7c77206f066c"
+}, {
+  "transactionData" : "{amount=5000, location=international, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 50,
+  "decision" : "SUSPICIOUS ⚠️",
+  "previousHash" : "303e13e90e3d09fba5c692633112aa53c951c99349d16b34f2aa7c77206f066c",
+  "currentHash" : "fc6ab1e1d0d627cc1138974b57a1eabea286a3cfd6613ab8210417e2433fef77"
+}, {
+  "transactionData" : "{userId=unknown, amount=5000, location=international}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "fc6ab1e1d0d627cc1138974b57a1eabea286a3cfd6613ab8210417e2433fef77",
+  "currentHash" : "bdc5345f04acf8db8e28480b4d509181f7f26cd022ebd6af12cdb842ca28b857"
+}, {
+  "transactionData" : "{userId=unknown, amount=5000, location=international}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "bdc5345f04acf8db8e28480b4d509181f7f26cd022ebd6af12cdb842ca28b857",
+  "currentHash" : "dc12d2426b26ea4eff6baca0ffe350d30ed0cf91f5f3117f392055a2cac5f0b4"
+}, {
+  "transactionData" : "{userId=unknown, amount=5000, location=international}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "dc12d2426b26ea4eff6baca0ffe350d30ed0cf91f5f3117f392055a2cac5f0b4",
+  "currentHash" : "4acaf9a8dcaafd0f46c619d1db4b2d9cc6e48944a4b5ca0921c033022e396a24"
+}, {
+  "transactionData" : "{amount=75000, location=Russia, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 100,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "4acaf9a8dcaafd0f46c619d1db4b2d9cc6e48944a4b5ca0921c033022e396a24",
+  "currentHash" : "02abf7d4decb60cdd6f2655edd0427e38ec84e6c0417f2b170d86c90fc9e211e"
+}, {
+  "transactionData" : "{userId=unknown, amount=5000, location=international}",
+  "riskScore" : 30,
+  "decision" : "APPROVED ✅",
+  "previousHash" : "02abf7d4decb60cdd6f2655edd0427e38ec84e6c0417f2b170d86c90fc9e211e",
+  "currentHash" : "1fcf1f6651aeaa786a1f36b19b1bbb985aae6d30c62784db78111fd941665075"
+}, {
+  "transactionData" : "{amount=75000, location=Russia, time=02:30, txnCountLast10Min=6}",
+  "riskScore" : 100,
+  "decision" : "BLOCKED ❌",
+  "previousHash" : "1fcf1f6651aeaa786a1f36b19b1bbb985aae6d30c62784db78111fd941665075",
+  "currentHash" : "ce10799dd9296eeef36b88b9ec7526ff59a0110d1a1a5d5fed4d71a624281cd0"
+} ]
